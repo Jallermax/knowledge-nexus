@@ -1,6 +1,6 @@
 requests~=2.34.2
 beautifulsoup4~=4.15.0
-neo4j~=5.28.1
+neo4j~=6.4.1
 langchain>=0.3.0
 langchain-community>=0.4.2
 langchain-core>=1.9.0
