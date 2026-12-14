@@ -14,4 +14,4 @@ spacy~=3.8.3
 streamlit~=1.68.0
 pyvis~=0.3.2
 python-dateutil~=4.0.0.0
-tiktoken~=0.8.0
+tiktoken~=0.14.0
